@@ -1,0 +1,71 @@
+enum Character {
+  // Leo/need
+  ICHIKA,
+  SAKI,
+  HONAMI,
+  SHIHO,
+  // MORE MORE JUMP!
+  MINORI,
+  HARUKA,
+  AIRI,
+  SHIZUKU,
+  // Vivid BAD SQUAD
+  KOHANE,
+  AN,
+  AKITO,
+  TOYA,
+  // Wonderlands×Showtime
+  TSUKASA,
+  EMU,
+  NENE,
+  RUI,
+  // 25-ji, Nightcord de.
+  KANADE,
+  MAFUYU,
+  ENA,
+  MIZUKI,
+  // VIRTUAL SINGER / Miku
+  MIKU_VS,
+  MIKU_LN,
+  MIKU_MMJ,
+  MIKU_VBS,
+  MIKU_WXS,
+  MIKU_N25,
+  // VIRTUAL SINGER / Rin
+  RIN_VS,
+  RIN_LN,
+  RIN_MMJ,
+  RIN_VBS,
+  RIN_WXS,
+  RIN_N25,
+  // VIRTUAL SINGER / Len
+  LEN_VS,
+  LEN_LN,
+  LEN_MMJ,
+  LEN_VBS,
+  LEN_WXS,
+  LEN_N25,
+  // VIRTUAL SINGER / Luka
+  LUKA_VS,
+  LUKA_LN,
+  LUKA_MMJ,
+  LUKA_VBS,
+  LUKA_WXS,
+  LUKA_N25,
+  // VIRTUAL SINGER / MEIKO
+  MEIKO_VS,
+  MEIKO_LN,
+  MEIKO_MMJ,
+  MEIKO_VBS,
+  MEIKO_WXS,
+  MEIKO_N25,
+  // VIRTUAL SINGER / KAITO
+  KAITO_VS,
+  KAITO_LN,
+  KAITO_MMJ,
+  KAITO_VBS,
+  KAITO_WXS,
+  KAITO_N25,
+}
+
+export { Character };
