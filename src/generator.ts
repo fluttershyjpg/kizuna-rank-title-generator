@@ -54,7 +54,7 @@ const generate = async (
       process.cwd(),
 
       filename ??
-        `./${removeInvalidFilenameCharacters(
+        `./output/${removeInvalidFilenameCharacters(
           lCharacterConfig.getName()
         )} and ${removeInvalidFilenameCharacters(
           rCharacterConfig.getName()
